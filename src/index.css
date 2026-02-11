@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+:root {
+  --bg-dark: #01080E;
+  --bg-panel: #011627;
+  --border-color: #1E2D3D;
+  --text-main: #607B96;
+  --text-white: #FFFFFF;
+  --accent-blue: #4D5BCE;
+  --accent-green: #43D9AD;
+  --accent-orange: #FEA55F;
+  --accent-purple: #5565E8;
+
+  font-family: 'Fira Code', 'Consolas', monospace;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--text-main);
+  background-color: var(--bg-dark);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-dark);
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
